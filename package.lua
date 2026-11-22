@@ -9,6 +9,7 @@ return {
 	dependencies = { },
 	files = {
 		"**.lua",
+		"!**spec.lua",
 		"!test*"
 	}
 }

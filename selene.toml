@@ -1,3 +1,4 @@
 std = "luajit"
 
-#[rules]
+[rules]
+unused_variable = "allow"
