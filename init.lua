@@ -1,4 +1,5 @@
 local miniz = require("miniz")
+local bit = bit32 or bit or require("bit")
 
 pcall(require, "table.new") -- Support for LuaJIT's require requirement (LuaJIT should make them always on tbh)
 pcall(require, "table.clear")
